@@ -8,6 +8,7 @@ Features
 🔒 Multiple password cracking methods
 🔑 User-friendly interface
 🚀 Fast and efficient operation
+
 How to Use
 
 Simply head over to the repository's link to download the tool. Once downloaded, launch the tool and follow the intuitive instructions provided to start the password cracking process.
